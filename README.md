@@ -1,9 +1,11 @@
-# Amazon Captcha Solver for Python with CapMonster Cloud
+# Amazon Captcha Solver for Python requests, No Browser (CapMonster Cloud)
 
 [![tests](https://github.com/CapMonsterCloud/python-amazon-captcha-solver/actions/workflows/test.yml/badge.svg)](https://github.com/CapMonsterCloud/python-amazon-captcha-solver/actions/workflows/test.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![requests](https://img.shields.io/badge/HTTP-requests-2C5BB4)](https://requests.readthedocs.io/)
 
-A runnable **Amazon captcha solver in Python**: it detects Amazon's "Enter the characters you see below" page, reads the captcha image and submits the answer using `requests` and the ImageToText task of the official [CapMonster Cloud](https://capmonster.cloud/en/image-to-text/?utm_source=github&utm_medium=repo-example&utm_campaign=python-amazon-captcha&utm_content=intro) Python SDK. No browser is needed.
+A runnable **Amazon captcha solver in Python**: it detects Amazon's "Enter the characters you see below" page, reads the captcha image and submits the answer using `requests` and the ImageToText task of the official [CapMonster Cloud image captcha solver](https://capmonster.cloud/en/image-to-text/?utm_source=github&utm_medium=repo-example&utm_campaign=python-amazon-captcha&utm_content=intro) Python SDK. No browser is needed.
 
 ## What this example does
 
@@ -55,7 +57,7 @@ pytest -q
 
 ## Get an API key
 
-This example needs a CapMonster Cloud account and API key. Register and get the key on the [image captcha recognition page](https://capmonster.cloud/en/image-to-text/?utm_source=github&utm_medium=repo-example&utm_campaign=python-amazon-captcha&utm_content=cta). There you will also find pricing and the API description.
+This example needs a CapMonster Cloud account and API key. Register and get the key on the [image captcha recognition page](https://capmonster.cloud/en/image-to-text/?utm_source=github&utm_medium=repo-example&utm_campaign=python-amazon-captcha&utm_content=cta). There you will also find pricing and the API description. New users can ask support for a $0.10 test balance after registering.
 
 ## Responsible use
 
@@ -65,3 +67,7 @@ Automated access to Amazon is governed by Amazon's Conditions of Use. Use this e
 
 - Python SDK: [CapMonster Cloud Python SDK](https://github.com/CapMonsterCloud/capmonster-python-captcha-solver)
 - Image captcha recognition with CapMonster Cloud: [capmonster.cloud/en/image-to-text](https://capmonster.cloud/en/image-to-text/?utm_source=github&utm_medium=repo-example&utm_campaign=python-amazon-captcha&utm_content=links)
+
+---
+
+Amazon is a trademark of Amazon.com, Inc. or its affiliates. CapMonster Cloud is not affiliated with or endorsed by Amazon.
