@@ -45,6 +45,12 @@ pytest -q
 - **Clean the answer.** Amazon uses Latin letters only, so `clean_answer()` uppercases the result and drops spaces, digits and punctuation that OCR sometimes adds.
 - **Retry loop.** Amazon may show another captcha after a correct answer; the script checks the response page and repeats.
 
+## ImageToText basics
+
+- The task takes a picture of the captcha and returns the recognized characters as text.
+- Send only the captcha image itself. The SDK takes the raw image bytes and encodes them for you.
+- Each captcha is solved separately: when Amazon shows a new image, download it again in the same session and send a new request.
+
 ## Common errors
 
 | Symptom | Cause and fix |
